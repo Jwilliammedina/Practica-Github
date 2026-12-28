@@ -1,2 +1,12 @@
-# Practica-Github
-Mi primer Proyecto de practica
+# Práctica de GitHub
+
+## Propósito
+Aprender a organizar un proyecto en GitHub.
+
+## Actividades
+- Crear y editar archivos.
+- Registrar cambios.
+- Organizar tareas.
+
+## Pendiente
+Practicar ramas y solicitudes de cambio.
