@@ -1,6 +1,15 @@
+let clics = 0;
+
+const contador = document.getElementById("contador");
 const boton = document.getElementById("boton");
-const mensaje = document.getElementById("mensaje");
+const reiniciar = document.getElementById("reiniciar");
 
 boton.addEventListener("click", function () {
-  mensaje.textContent = "¡Mi primer botón funciona!";
+  clics = clics + 1;
+  contador.textContent = clics;
+});
+
+reiniciar.addEventListener("click", function () {
+  clics = 0;
+  contador.textContent = clics;
 });
