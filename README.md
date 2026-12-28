@@ -10,3 +10,5 @@ Aprender a organizar un proyecto en GitHub.
 
 ## Pendiente
 Practicar ramas y solicitudes de cambio.
+
+cambio de prueba en una rama.
